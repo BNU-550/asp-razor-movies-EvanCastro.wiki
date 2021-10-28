@@ -17,7 +17,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+https://github.com/BNU-550/asp-mvc-movies-EvanCastro/tree/master/asp-razor-movies
 
 ![image](https://user-images.githubusercontent.com/77395678/139180447-5d17c3fe-7c85-4bdf-b818-1c74fa5173fa.png)
 
