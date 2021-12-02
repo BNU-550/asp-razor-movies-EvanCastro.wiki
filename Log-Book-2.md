@@ -41,8 +41,10 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/BNU-550/asp-mvc-movies-EvanCastro-/tree/master/ASP-MVC-Movies
+![](https://github.com/BNU-550/asp-mvc-movies-EvanCastro-/blob/master/Screenshots/List%20of%20Movies.png)
+![](https://github.com/BNU-550/asp-mvc-movies-EvanCastro-/blob/master/Screenshots/MVC%20Models.png)
+![](https://github.com/BNU-550/asp-mvc-movies-EvanCastro-/blob/master/Screenshots/required.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
