@@ -63,7 +63,10 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Validation.png?raw=true)
+![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Added%20Student.png?raw=true)
+![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Drop%20data%20base%20pt1.png?raw=true)
+![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Student%20Details%20.png?raw=true)
 
 ## Task 4 MVC Contoso (10 marks)
 
