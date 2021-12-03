@@ -27,3 +27,5 @@ Complex data model:
 ![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Drop%20database%20pt2.png?raw=true)
 ![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Drop%20database%20pt3.png?raw=true)
 ![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Drop%20database%20pt4.png?raw=true)
+![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Data%20Migration%20.png?raw=true)
+![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Migration%20table.png?raw=true)
