@@ -84,28 +84,31 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/tree/master/ASP-MVC-Contoso
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Scaffolding%20and%20controller.png?raw=true)
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Web%20page.png?raw=true)
 
 ## Question 5 (1 mark)
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+The key advantage of EF over direct data access is increased developer productivity. We no longer write Assembly code; instead, we let the compiler produce it. As tools like EF improve, we will stop writing SQL and instead use them.
 
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
-- Model First
-- Code First
+- Database First-When a database is ready, the database first technique is employed; after that, Entity Framework will finish its job and construct plain old C# object entities.
+
+- Model First- Model first approach is constructing a model first and allowing workflow to generate the database script and text template will generate the plain old C# objects entities. Model first Approach is limited on controlling both entities and database.
+
+- Code First- Code First is a common strategy that gives you complete control over your code rather than the database.
+We can execute all database operations from the code with this method, and manual updates to the database are no longer possible because everything is dependent on the code.
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+Razor pages is an example of database first approach and we used this type of approach in task 1 
