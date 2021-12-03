@@ -14,7 +14,9 @@
 6.Issues are suggestions for improvements, tasks, or questions about the repository.
 
 
-## Question 2 (2 marks) – Minification is defined as the process of removing all unnecessary characters from the entire code, that is, removing some unimportant characters from the general code without affecting the functionality or effectiveness of the general code. It enables simple access to the webpage by providing the user with access to the minified version of the webpage rather than sending them the complete version of the webpage. This allows visitors to effortlessly interact with a webpage while still having access to the entire website's information. It improves response speeds while decreasing loading time. Minification is also done to reduce the file size
+## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
+
+Minification is defined as the process of removing all unnecessary characters from the entire code, that is, removing some unimportant characters from the general code without affecting the functionality or effectiveness of the general code. It enables simple access to the webpage by providing the user with access to the minified version of the webpage rather than sending them the complete version of the webpage. This allows visitors to effortlessly interact with a webpage while still having access to the entire website's information. It improves response speeds while decreasing loading time. Minification is also done to reduce the file size
 
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
