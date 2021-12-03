@@ -32,10 +32,14 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] 
-![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Search.png?raw=true)
-![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Result%20of%20search.png?raw=true)
-![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Pagination%20.png?raw=true)
-![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Pagination%20next.png?raw=true)
-![](https://github.com/BNU-550/asp-razor-contoso-EvanCastro/blob/master/Screenshot/Student%20Details%20.png?raw=true)
+https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/tree/master/ASP-MVC-Contoso
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Sorting.PNG?raw=true)
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Sort%20Name%20Descending%20.png?raw=true)
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Search%20pt1.png?raw=true)
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Search%20pt%202.png?raw=true)
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Page%201.png?raw=true)
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Page%202.png?raw=true)
+![](https://github.com/BNU-550/asp-mvc-contoso-EvanCastro/blob/master/Screenshots/Student%20Stats.png?raw=true)
+
+
 
