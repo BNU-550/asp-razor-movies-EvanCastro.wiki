@@ -22,6 +22,7 @@ https://github.com/BNU-550/asp-mvc-movies-EvanCastro/tree/master/asp-razor-movie
 ![image](https://user-images.githubusercontent.com/77395678/139180447-5d17c3fe-7c85-4bdf-b818-1c74fa5173fa.png)
 
 ![image](https://user-images.githubusercontent.com/77395678/139180586-a93f232b-b3f1-4ad7-a53c-3527a427dc07.png)
+![](https://github.com/BNU-550/asp-razor-movies-EvanCastro/blob/master/Scaffolding%20and%20models.PNG)
 
 
 
